@@ -1,1 +1,1 @@
-# Tradyx -- Deterministic Limit Order Book Engine (C++20)
+# Tradyx - Deterministic Limit Order Book Engine (C++20)
