@@ -1,0 +1,12 @@
+# Build directory & binaries
+build/
+.cache/
+*.o
+*.out
+*.exe
+*.dSYM/
+lob_demo
+test_order_book
+
+# macOS metadata
+.DS_Store
